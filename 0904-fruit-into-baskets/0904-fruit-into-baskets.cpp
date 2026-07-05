@@ -5,7 +5,7 @@ public:
         int length = fruits.size();
         int left = 0, max_trees = 0;
 
-        map<int, int> mpp;
+        unordered_map<int, int> mpp;
 
         for (int right = 0; right < length; right++) {
 
