@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0485-max-consecutive-ones) |
 | [0713-subarray-product-less-than-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0904-fruit-into-baskets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 ## Math
 |  |
@@ -112,8 +115,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
