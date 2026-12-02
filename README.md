@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0018-4sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0070-climbing-stairs) |
@@ -162,4 +164,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
+## String
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
