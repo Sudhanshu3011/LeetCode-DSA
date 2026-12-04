@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0031-next-permutation) |
+| [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
@@ -189,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0347-top-k-frequent-elements) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
