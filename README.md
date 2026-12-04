@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 ## Manacher
 |  |
 | ------- |
