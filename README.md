@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 ## Manacher
 |  |
 | ------- |
