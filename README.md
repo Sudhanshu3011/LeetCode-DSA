@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0008-string-to-integer-atoi) |
 | [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0567-permutation-in-string) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
+| [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 ## Backtracking
 |  |
 | ------- |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -238,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
