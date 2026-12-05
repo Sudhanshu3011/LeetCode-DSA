@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
+| [0039-combination-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0053-maximum-subarray) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
