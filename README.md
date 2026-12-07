@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0125-valid-palindrome) |
@@ -271,4 +273,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
