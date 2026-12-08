@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
+| [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [2498-frog-jump-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2498-frog-jump-ii) |
 ## Dynamic Programming
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0904-fruit-into-baskets) |
+| [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0567-permutation-in-string) |
+| [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Manacher
 |  |
@@ -308,4 +311,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 <!---LeetCode Topics End-->
