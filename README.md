@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0347-top-k-frequent-elements) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0146-lru-cache) |
 | [0232-implement-queue-using-stacks](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 ## Linked List
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0143-reorder-list](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0146-lru-cache) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -387,4 +390,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
