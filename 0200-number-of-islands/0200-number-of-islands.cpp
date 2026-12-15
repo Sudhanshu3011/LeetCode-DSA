@@ -1,5 +1,25 @@
 class Solution {
 private:
+    void dfs(vector<vector<char>>& grid, vector<vector<int>>& visited, int row,
+             int col, int n, int m) {
+
+        if (row < 0 || row >= n || col < 0 || col >= m || visited[row][col] ||
+            grid[row][col] == '0')
+            return;
+
+        vector<int> d_row = {0, 1, 0, -1};
+        vector<int> d_col = {-1, 0, 1, 0};
+
+        visited[row][col] = 1;
+
+        for (int i = 0; i < 4; i++) {
+
+            int neigh_row = row + d_row[i];
+            int neigh_col = col + d_col[i];
+
+            dfs(grid, visited, neigh_row, neigh_col, n, m);
+        }
+    }
     void bfs(vector<vector<char>>& grid, vector<vector<int>>& visited, int row,
              int col, int n, int m) {
 
@@ -43,7 +63,8 @@ public:
 
                 if (grid[row][col] == '1' && !visited[row][col]) {
 
-                    bfs(grid, visited, row, col, n, m);
+                    // bfs(grid, visited, row, col, n, m);
+                    dfs(grid, visited, row, col, n, m);
                     Islands++;
                 }
             }
