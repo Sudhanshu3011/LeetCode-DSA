@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2256-minimum-average-difference) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Backtracking
 |  |
 | ------- |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -404,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Algorithm X
 |  |
 | ------- |
