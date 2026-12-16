@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0739-daily-temperatures) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 ## String
 |  |
 | ------- |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Backtracking
 |  |
@@ -312,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
+| [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -415,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
