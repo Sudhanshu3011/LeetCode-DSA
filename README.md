@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2498-frog-jump-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2498-frog-jump-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3364-minimum-positive-sum-subarray) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -435,4 +436,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0146-lru-cache) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
