@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2256-minimum-average-difference) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 ## String
 |  |
 | ------- |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0210-course-schedule-ii) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
@@ -462,4 +465,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0207-course-schedule) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
