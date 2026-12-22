@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [2256-minimum-average-difference](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2256-minimum-average-difference) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Queue
 |  |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Manacher
 |  |
