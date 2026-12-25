@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0169-majority-element) |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0125-valid-palindrome) |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0567-permutation-in-string) |
@@ -315,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0078-subsets) |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
 ## Simulation
 |  |
 | ------- |
@@ -421,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0572-subtree-of-another-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
 ## Binary Search Tree
 |  |
@@ -491,4 +496,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
