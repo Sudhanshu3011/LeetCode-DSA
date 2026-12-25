@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
 |  |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 ## Math
 |  |
 | ------- |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Manacher
