@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0853-car-fleet](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0853-car-fleet) |
 | [0904-fruit-into-baskets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Stack
 |  |
