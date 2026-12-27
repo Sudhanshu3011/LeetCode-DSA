@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0509-fibonacci-number](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0509-fibonacci-number) |
+| [3894-traffic-signal-color](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Manacher
 |  |
 | ------- |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
