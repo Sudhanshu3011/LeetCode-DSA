@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 | [0853-car-fleet](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0853-car-fleet) |
 | [0904-fruit-into-baskets](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 | [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [2498-frog-jump-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2498-frog-jump-ii) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 ## String
 |  |
@@ -322,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Backtracking
@@ -360,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
 | [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -472,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0695-max-area-of-island) |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -537,4 +544,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0322-coin-change) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
