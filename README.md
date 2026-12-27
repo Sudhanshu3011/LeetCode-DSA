@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0416-partition-equal-subset-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0485-max-consecutive-ones](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0493-reverse-pairs) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -555,4 +558,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0778-swim-in-rising-water) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
