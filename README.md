@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0647-palindromic-substrings) |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0338-counting-bits) |
 ## Simulation
 |  |
 | ------- |
