@@ -1,43 +1,102 @@
 class Solution {
 public:
-    bool subsetSumToK(int n, int k, vector<int>& arr) {
-        // Write your code here.
+    bool canPartition(vector<int>& nums) {
+        int n = nums.size();
+        int sum = accumulate(nums.begin(), nums.end(), 0);
+        if (sum & 1)
+            return false;
+        int target = sum >> 1;
 
-        // vector<vector<bool>> dp(n, vector<bool>(k+1, false));
-        vector<bool> prev(k + 1, false);
-        vector<bool> curr(k + 1, false);
-        prev[0] = true;
-        // dp[0][0]=true;
-        if (arr[0] <= k)
-            prev[arr[0]] = true;
-        // for(int i=0;i<n;i++)dp[i][0]=true;
+        vector<vector<int>> dp(n, vector<int>(target + 1, 0));
 
-        for (int i = 1; i < n; i++) {
-            vector<bool> curr(k + 1, false);
-            curr[0] = true;
-            for (int j = 1; j <= k; j++) {
+        for (int i = 0; i < n; i++) {
+            dp[i][0] = 1;
+        }
+        if (nums[0] <= target) {
+            dp[0][nums[0]] = 1;
+        }
 
-                bool take = false;
+        for (int ind = 1; ind < n; ind++) {
 
-                if (arr[i] <= j) {
-                    take = prev[j - arr[i]];
+            for (int j = 1; j <= target; j++) {
+
+                bool dont_take = dp[ind - 1][j];
+
+                bool take = 0;
+
+                if (j >= nums[ind]) {
+                    take = dp[ind - 1][j - nums[ind]];
                 }
 
-                bool not_take = prev[j];
-
-                curr[j] = take || not_take;
+                dp[ind][j] = take || dont_take;
             }
-            prev = curr;
         }
-        return prev[k];
-    }
-    bool canPartition(vector<int>& nums) {
 
-        int sum = accumulate(nums.begin(), nums.end(), 0);
-
-        if (sum % 2 != 0)
-            return false;
-        else
-            return subsetSumToK(nums.size(), sum / 2, nums);
+        return dp[n - 1][target];
     }
 };
+// memoization
+// class Solution {
+// public:
+//     bool equal_sum(int ind, int target, vector<int>& nums,
+//                    vector<vector<int>>& memo) {
+
+//         if (ind == -1) {
+//             return target == 0 ? true : false;
+//         }
+//         if (memo[ind][target] != -1)
+//             return memo[ind][target];
+
+//         bool dont_take = equal_sum(ind - 1, target, nums, memo);
+
+//         bool take = false;
+
+//         if (target >= nums[ind]) {
+//             take = equal_sum(ind - 1, target - nums[ind], nums, memo);
+//         }
+
+//         return memo[ind][target] = dont_take || take;
+//     }
+//     bool canPartition(vector<int>& nums) {
+//         int n = nums.size();
+//         int sum = accumulate(nums.begin(), nums.end(), 0);
+//         int target = sum >> 1;
+
+//         vector<vector<int>> memo(n, vector<int>(target + 1, -1));
+
+//         if (sum & 1)
+//             return false;
+
+//         return equal_sum(n - 1, target, nums, memo);
+//     }
+// };
+
+// recursion
+// class Solution {
+// public:
+//     bool equal_sum(int ind, int target, vector<int>& nums) {
+
+//         if (ind == -1) {
+//             return target == 0 ? true : false;
+//         }
+
+//         bool dont_take = equal_sum(ind - 1, target, nums);
+
+//         bool take = false;
+
+//         if (target >= nums[ind]) {
+//             take = equal_sum(ind - 1, target - nums[ind], nums);
+//         }
+
+//         return dont_take || take;
+//     }
+//     bool canPartition(vector<int>& nums) {
+//         int n = nums.size();
+//         int sum = accumulate(nums.begin(), nums.end(), 0);
+
+//         if (sum & 1)
+//             return false;
+
+//         return equal_sum(n - 1, sum >> 1, nums);
+//     }
+// };
