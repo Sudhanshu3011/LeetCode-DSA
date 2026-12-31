@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0523-continuous-subarray-sum) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3894-traffic-signal-color](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
@@ -533,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Topological Sort
 |  |
