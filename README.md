@@ -404,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0210-course-schedule-ii) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
