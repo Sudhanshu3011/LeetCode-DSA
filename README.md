@@ -401,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [3310-remove-methods-from-project](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
 | ------- |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1584-min-cost-to-connect-all-points](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1791-find-center-of-star-graph](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [3310-remove-methods-from-project](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3310-remove-methods-from-project) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -515,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [3310-remove-methods-from-project](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/3310-remove-methods-from-project) |
 ## Algorithm X
 |  |
 | ------- |
