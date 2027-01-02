@@ -608,4 +608,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0176-second-highest-salary](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0176-second-highest-salary) |
 | [1484-group-sold-products-by-the-date](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1484-group-sold-products-by-the-date) |
+| [1757-recyclable-and-low-fat-products](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
