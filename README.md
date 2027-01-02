@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0647-palindromic-substrings) |
 | [0981-time-based-key-value-store](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Sudhanshu3011/LeetCode-DSA/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
